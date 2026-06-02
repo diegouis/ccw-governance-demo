@@ -1,0 +1,14 @@
+{
+  "name": "provectus-governance-marketplace",
+  "description": "Provectus private marketplace for agentic-AI governance — ships policy, enforcement, audit, and safe-by-default skills for regulated teams.",
+  "owner": {
+    "name": "Provectus"
+  },
+  "plugins": [
+    {
+      "name": "provectus-governance",
+      "source": "./plugins/provectus-governance",
+      "description": "Governance guardrails for agentic AI: policy charter, deterministic PreToolUse enforcement, audit logging, and safe-by-default FSI skill."
+    }
+  ]
+}

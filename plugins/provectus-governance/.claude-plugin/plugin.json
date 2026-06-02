@@ -1,0 +1,8 @@
+{
+  "name": "provectus-governance",
+  "description": "Provectus governance guardrails for agentic AI — policy charter, deterministic PreToolUse enforcement, audit logging, and safe-by-default skills for regulated (FSI) teams.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Provectus"
+  }
+}

@@ -1,0 +1,24 @@
+# Secrets / credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.*
+secrets/
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.vite/
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Demo runtime artifacts (regenerated)
+audit-log.jsonl
+*.local
